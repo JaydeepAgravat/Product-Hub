@@ -20,3 +20,14 @@
 <p align="center">
   Click on a thumbnail to watch the demo video
 </p>
+
+## 📦 APK Download
+
+<p align="center">
+  <a href="./app-release.apk">
+    <img
+      src="https://img.shields.io/badge/Download-Android_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white"
+      alt="Download APK"
+    />
+  </a>
+</p>
